@@ -53,7 +53,7 @@ document.getElementById('contactForm').addEventListener('submit', event => {
   const email = form.email.value.trim();
   const subject = form.subject.value;
   const message = form.message.value.trim();
-  const recipient = 'ecobelajar@example.com'; // Ganti dengan alamat email aktif pengelola.
+  const recipient = 'ndaamariskaa21@gmail.com'; // Ganti dengan alamat email aktif pengelola.
   const body = `Nama: ${name}%0AEmail: ${email}%0A%0A${encodeURIComponent(message)}`;
   document.getElementById('formNote').textContent = 'Aplikasi email sedang dibuka. Periksa kembali alamat tujuan sebelum mengirim.';
   window.location.href = `mailto:${recipient}?subject=${encodeURIComponent('[EcoBelajar] ' + subject)}&body=${body}`;
